@@ -25,7 +25,7 @@ This will require three steps, as Termux currently has no Bluetooth support, alt
 
 1. **connecting the modem to your Android device.** The PACTOR modem is a normal, serial Bluetooth device. The procedure how to set up Bluetooth on your modem is described in the [DR-7X00 installation guide](https://www.p4dragon.com/download/InstallationGuide_DR-7X00.pdf). Once you've set it up, you should be able to pair your modem to your Android device. 
 2. **Setting up the Bluetooth/IP bridge**. Start one of the apps mentioned before. It will show you a 3-folded screen: two "endpoints" on top and some statistics below. We are interested in the endpoints. On the one side, you select `Connect to classic Bluetooth device` and on the next screen, you select your PACTOR modem. On the other side, you select `Start TCP server`. On the next screen, change the port to some number above 1024. I used 8899 here. We need the number later.
-
+[[images/IMG_20211227_210405_188.jpg]] [[images/IMG_20211227_210353_158.jpg]] [[images/IMG_20211227_210338_233.jpg]] 
 
 ## Tunneling the Bluetooth device into Termux
 
