@@ -29,7 +29,7 @@ The PACTOR support is included in the standard distribution of [Pat](http://getp
 
 #### setup
 
-Once you have successfully compiled Pat as described above, [configure it](https://github.com/la5nta/pat/wiki/The-command-line-interface#configure). Afterwards you should add an entry to your $HOME/.wl2k/config.json file like this:
+Once you have successfully installed Pat, [configure it](https://github.com/la5nta/pat/wiki/The-command-line-interface#configure). Afterwards you should use `pat configure` add an entry to your config.json file like this:
 
 ```json
 "pactor": {
